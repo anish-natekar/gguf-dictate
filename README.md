@@ -7,6 +7,30 @@ several colours, add a voice note per colour, queue several snips and paste them
 
 > **Status: early.** Linux (Ubuntu GNOME, X11) is tested. Windows is implemented but **not yet tested on real hardware**; see [Support](#support).
 
+## Screenshots
+
+Rendered from the app's own widgets with made-up demo data.
+
+**Dictation** (the waveform pill and spinner are the app's; the text box and step labels are an illustration)
+
+![Hold the hotkey, release, and the text is typed](docs/screenshots/dictation.png)
+
+**Snip + annotate + voice notes**
+
+![Snip editor with a capture box, coloured drawings and a note per colour](docs/screenshots/snip.png)
+
+**Meetings library**
+
+![Meetings window with calendar, search, notes and transcript](docs/screenshots/meetings.png)
+
+**Meeting recorder pill**
+
+![Recorder pill when ready and while recording](docs/screenshots/meeting-pill.png)
+
+**Settings**
+
+![Settings dialog with model path and hotkeys](docs/screenshots/settings.png)
+
 ## What it does
 
 - **Push-to-talk dictation** into any text box: hold the hotkey, speak, release.
